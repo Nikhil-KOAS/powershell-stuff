@@ -24,3 +24,11 @@
   * Open while-smooth.ps1 in github and copy the source code
   * Right click on the windows icon, select Windows Powershell, and paste in the text from before
 
+## How to install Minecraft Education: (semicomplex method)
+* Download mce.txt from this page
+* Open it in a text editor (eg  notepad, vscode)
+* change the username on line 15 (BEDFORD_SCHOOL/<username>) to your username, eg BrownT
+* Change the filename to mce.xml - if you cannot currently do this look up how to change filename extensions on google
+* Go to task scheduler, import task, and select the previous file.
+* Press Run
+* Minecraft Education is now installed on your computer, and will continue to be installed every hour until the task is disabled.
